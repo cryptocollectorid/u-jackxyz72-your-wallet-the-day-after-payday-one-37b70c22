@@ -1,0 +1,3 @@
+# local test runs of the entry program
+output/
+node_modules/
